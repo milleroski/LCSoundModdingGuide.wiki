@@ -1,1 +1,1 @@
-Welcome to the LCSoundModdingGuide wiki!
+Welcome to the Lethal Company Sound Modding wiki!
